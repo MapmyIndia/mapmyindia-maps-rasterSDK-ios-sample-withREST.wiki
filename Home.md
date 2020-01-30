@@ -9,7 +9,7 @@ In this section you will find documentation for
 
 REST API kit is a custom framework for developers to consume our RESTful APIs within their applications, easily, and without having to develop such functionality from scratch.
 
-This wiki will be continually enhanced to offer more insights and reference material on how to best utilize our Vector SDK for iOS.
+This wiki will be continually enhanced to offer more insights and reference material on how to best utilize our Raster SDK for iOS.
 
 Thank you
 Team MapmyIndia
