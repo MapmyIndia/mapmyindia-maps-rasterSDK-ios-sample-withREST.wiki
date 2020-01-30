@@ -10,5 +10,5 @@
 	* [Polylines](https://github.com/MapmyIndia/mapmyindia-maps-rasterSDK-ios-sample-withREST/wiki#Polylines)
 	* [Polygons](https://github.com/MapmyIndia/mapmyindia-maps-rasterSDK-ios-sample-withREST/wiki#Polygons)
 	* [Circles](https://github.com/MapmyIndia/mapmyindia-maps-rasterSDK-ios-sample-withREST/wiki#Circles)
-	* [Add Map Instance](https://github.com/MapmyIndia/mapmyindia-maps-rasterSDK-ios-sample-withREST/wiki/AddMapView)
+
 - [REST API Kit](https://github.com/MapmyIndia/mapmyindia-maps-vectorSDK-iOS-sample-withREST-beta/wiki/REST-API-Kit)
