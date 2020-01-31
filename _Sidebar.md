@@ -1,4 +1,4 @@
-- [Raster iOS Map](https://github.com/MapmyIndia/mapmyindia-maps-rasterSDK-ios-sample-withREST/wiki/Raster-iOS-Map)
+- [Raster iOS Map](https://github.com/MapmyIndia/mapmyindia-maps-rasterSDK-ios-sample-withREST)
 	* [Getting Started](https://github.com/MapmyIndia/mapmyindia-maps-rasterSDK-ios-sample-withREST/wiki#Getting-Started)
 	* [API Usage](https://github.com/MapmyIndia/mapmyindia-maps-rasterSDK-ios-sample-withREST/wiki#API-Usage)
 	* [Setup your Project](https://github.com/MapmyIndia/mapmyindia-maps-rasterSDK-ios-sample-withREST/wiki#Setup-your-Project)

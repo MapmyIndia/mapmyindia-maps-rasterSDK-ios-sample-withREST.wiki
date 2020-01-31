@@ -8,7 +8,7 @@
 
 ## [Getting Started](#Getting-Started)
 
- MapmyIndia’s iOS Map SDK helps to embed MapmyIndia maps within your iOS application. Through customized raster tiles, you can add different map layers to your application and add bunch of controls and gestures to enhance map usability thus creating potent map based solutions for your customers.
+ MapmyIndia’s iOS Raster Map SDK helps to embed MapmyIndia maps within your iOS application. Through customized raster tiles, you can add different map layers to your application and add bunch of controls and gestures to enhance map usability thus creating potent map based solutions for your customers.
 
   
 
@@ -105,19 +105,12 @@ Add the following to your `application:didFinishLaunchingWithOptions`: method, r
 
 ```objectivec
 
-[MapmyIndiaAccountManager setMapSDKKey:@.MAP SDK KEY.];
-
-[MapmyIndiaAccountManager setRestAPIKey:@"REST API KEY.];
-
-[MapmyIndiaAccountManager setAtlasClientId:@.ATLAS CLIENT ID"];
-
-[MapmyIndiaAccountManager setAtlasClientSecret:@.ATLAS CLIENT
-
-SECRET.];[MapmyIndiaAccountManager setAtlasGrantType:@.GRANT TYPE.];
-
-//always put client_credentials
-
-[MapmyIndiaAccountManager setAtlasAPIVersion:@.1.3.11"]; // Optional; deprecated
+[MapmyIndiaAccountManager setMapSDKKey:@"MAP SDK_KEY"];
+[MapmyIndiaAccountManager setRestAPIKey:@"REST API_KEY"];
+[MapmyIndiaAccountManager setAtlasClientId:@"ATLAS CLIENT_ID"];
+[MapmyIndiaAccountManager setAtlasClientSecret:@"ATLAS CLIENT_SECRET"];
+[MapmyIndiaAccountManager setAtlasGrantType:@"GRANT_TYPE"]; //always put client_credentials
+[MapmyIndiaAccountManager setAtlasAPIVersion:@"1.3.11"]; // Optional; deprecated
 
 ```
 
@@ -125,17 +118,12 @@ SECRET.];[MapmyIndiaAccountManager setAtlasGrantType:@.GRANT TYPE.];
 
 ```swift
 
-MapmyIndiaAccountManager.setMapSDKKey("MAP SDK KEY")
-
-MapmyIndiaAccountManager.setRestAPIKey(.REST API KEY")
-
-MapmyIndiaAccountManager.setAtlasClientId("ATLAS CLIENT ID")
-
-MapmyIndiaAccountManager.setAtlasClientSecret("ATLAS CLIENT SECRET")
-
-MapmyIndiaAccountManager.setAtlasGrantType("GRANT TYPE.) //always put client_credentials
-
-MapmyIndiaAccountManager.setAtlasAPIVersion(.1.3.11") // Optional; deprecated
+MapmyIndiaAccountManager.setMapSDKKey("MAP SDK_KEY")
+MapmyIndiaAccountManager.setRestAPIKey("REST API_KEY")
+MapmyIndiaAccountManager.setAtlasClientId("ATLAS CLIENT_ID")
+MapmyIndiaAccountManager.setAtlasClientSecret("ATLAS CLIENT_SECRET")
+MapmyIndiaAccountManager.setAtlasGrantType("GRANT_TYPE") //always put client_credentials
+MapmyIndiaAccountManager.setAtlasAPIVersion("1.3.11") // Optional; deprecated
 
 ```
 
